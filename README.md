@@ -25,7 +25,9 @@ Buscando oportunidade de estágio em Desenvolvimento de Software/Web.
 
 ## Tecnologias 💻
 
-`Java` `JavaScript` `HTML5` `CSS3` `MySQL` `Git` `Pandas` `Python`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,javascript,html,css,mysql,git,python&theme=dark" />
+</p>
 
 ## Formação 🎓
 
