@@ -23,7 +23,7 @@ Buscando oportunidade de estágio em Desenvolvimento de Software/Web.
 - Boas práticas de versionamento com Git
 - Evolução contínua como desenvolvedor
 
-## Tecnologias 💻
+## Tecnologias & Ferramentas 💻
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,javascript,html,css,mysql,git,python&theme=dark" />
