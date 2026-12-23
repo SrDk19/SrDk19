@@ -6,11 +6,11 @@
 
 ## Sobre mim
 
-Sou estudante de **Ciência da Computação na UNIP**, em Brasília, com formatura prevista para dezembro de 2027. Busco estágio em **dados, automação ou Python**.
+Sou estudante de **Ciência da Computação na UNIP**, em Brasília-DF, com formatura prevista para dezembro de 2027. Busco estágio em **dados, automação ou Python**.
 
 Já fiz um painel com 18 milhões de registros de preços, um controle de acesso por reconhecimento facial e um chat em rede.
 
-**Contato:** [jvalvessouza2005@gmail.com](mailto:jvalvessouza2005@gmail.com)
+**Contato:** [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-v-20624a34a/) | [jvalvessouza2005@gmail.com](mailto:jvalvessouza2005@gmail.com)
 
 ## Projetos
 
