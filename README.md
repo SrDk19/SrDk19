@@ -4,10 +4,31 @@
 
 </div>
 
-<br>Opa, eu sou o João ☕
+<br>Opa, eu sou o João Victor ☕
 
-Estudante de Ciência da Computação na UNIP | Desenvolvedor Web  
-Buscando oportunidade de estágio em Desenvolvimento de Software/Web.
+Estudante de Ciência da Computação na UNIP, com formatura prevista para dezembro de 2027
+Buscando oportunidade de estágio
+
+## Projetos em destaque
+
+Preço dos combustíveis: DF e Brasil
+
+Painel interativo que compara os preços do DF com a média nacional.
+
+Processa 18 milhões de registros de 2004 a 2017 com pandas
+Projeta os próximos 12 meses com um modelo estatístico (Holt-Winters)
+Gera uma página única em HTML, CSS e JavaScript, que funciona sem internet
+Python pandas statsmodels JavaScript
+
+PetLover
+
+Sistema de petshop para o terminal, com cadastros, login por tipo de usuário e agendamentos. Foi um dos meus primeiros projetos.
+Python
+
+Projetos da faculdade (código privado)
+Controle de acesso por reconhecimento facial: três níveis de acesso, com cadastro e identificação pela webcam. Feito em equipe. Java OpenCV Swing
+Chat em rede: servidor TCP com vários clientes simultâneos e interface gráfica. Java sockets threads
+Java sockets threads
 
 ## Sobre mim
 
@@ -20,8 +41,8 @@ Buscando oportunidade de estágio em Desenvolvimento de Software/Web.
 ## Estou aprendendo agora
 
 - Aprofundamento em desenvolvimento web (front-end e back-end)
+- Buscando conhecimento como desenvolvedor
 - Boas práticas de versionamento com Git
-- Evolução contínua como desenvolvedor
 
 ## Tecnologias & Ferramentas
 
@@ -33,9 +54,3 @@ Buscando oportunidade de estágio em Desenvolvimento de Software/Web.
 
 - **Bacharelado em Ciência da Computação** — Universidade Paulista (UNIP)  
   02/2024 – 12/2027
-- **Ensino Médio** — Centro de Ensino Médio Setor Oeste  
-  2020 – 2023
-
-## Projetos
-
-Alguns dos meus projetos acadêmicos estão disponíveis nos repositórios fixados no perfil (APS, sistemas com verificação e biometria, PetLover, etc.).
