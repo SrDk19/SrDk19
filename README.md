@@ -9,7 +9,7 @@
 Estudante de Ciência da Computação na UNIP | Desenvolvedor Web  
 Buscando oportunidade de estágio em Desenvolvimento de Software/Web.
 
-## Sobre mim 👤
+## Sobre mim
 
 - ☕ Java e JavaScript são as linguagens nas quais mais me identifico
 - 🌐 Base sólida em desenvolvimento web (HTML5, CSS3) e lógica de programação
@@ -17,13 +17,13 @@ Buscando oportunidade de estágio em Desenvolvimento de Software/Web.
 - 🔧 Utilizo Git, Pandas, modelagem UML e fundamentos de redes
 - 💼 Disciplinado com prazos, adaptável e com boa comunicação
 
-## Estou aprendendo agora 🖊️
+## Estou aprendendo agora
 
 - Aprofundamento em desenvolvimento web (front-end e back-end)
 - Boas práticas de versionamento com Git
 - Evolução contínua como desenvolvedor
 
-## Tecnologias & Ferramentas 💻
+## Tecnologias & Ferramentas
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,javascript,html,css,mysql,git,python&theme=dark" />
