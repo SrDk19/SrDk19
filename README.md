@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0b2e,100:7c3aed&height=220&section=header&text=João%20Victor%20Alves&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20•%20Java%20•%20JavaScript&descAlignY=58&descSize=18" width="100%" alt="João Victor : Python, Java e JavaScript"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0b2e,100:7c3aed&height=220&section=header&text=João%20Victor&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20•%20Java%20•%20JavaScript&descAlignY=58&descSize=18" width="100%" alt="João Victor : Python, Java e JavaScript"/>
 
 </div>
 
