@@ -11,11 +11,11 @@ Buscando oportunidade de estágio em Desenvolvimento de Software/Web.
 
 ## Sobre mim
 
-- ☕ Java e JavaScript são as linguagens nas quais mais me identifico
-- 🌐 Base sólida em desenvolvimento web (HTML5, CSS3) e lógica de programação
-- 🗄️ Experiência com banco de dados MySQL
-- 🔧 Utilizo Git, Pandas, modelagem UML e fundamentos de redes
-- 💼 Disciplinado com prazos, adaptável e com boa comunicação
+- Java e JavaScript são as linguagens nas quais mais me identifico
+- Base sólida em desenvolvimento web (HTML5, CSS3) e lógica de programação
+- Experiência com banco de dados MySQL
+- Utilizo Git, Pandas, modelagem UML e fundamentos de redes
+- Disciplinado com prazos, adaptável e com boa comunicação
 
 ## Estou aprendendo agora
 
@@ -36,6 +36,6 @@ Buscando oportunidade de estágio em Desenvolvimento de Software/Web.
 - **Ensino Médio** — Centro de Ensino Médio Setor Oeste  
   2020 – 2023
 
-## Projetos 📊
+## Projetos
 
 Alguns dos meus projetos acadêmicos estão disponíveis nos repositórios fixados no perfil (APS, sistemas com verificação e biometria, PetLover, etc.).
